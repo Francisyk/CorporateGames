@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <title>Is This Allowed?</title>
+
+  <link rel="stylesheet" href="css/isthisallowed.css">
+</head>
+
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Is This <span>Allowed?</span></h1>
+      <p>
+        Read the situation and decide if it is allowed or not.
+      </p>
+    </header>
+
+    <section class="game">
+      <div class="question-box">
+        <p class="label">Situation:</p>
+        <h2 id="question-text">
+          Click “New situation” to start
+        </h2>
+      </div>
+
+      <div class="actions">
+        <button class="button allow" onclick="answer(true)">
+          Allowed
+        </button>
+
+        <button class="button deny" onclick="answer(false)">
+          Not allowed
+        </button>
+      </div>
+
+      <div id="result" class="result hidden"></div>
+
+      <div class="buttons">
+        <button class="button primary" onclick="newQuestion()">
+          New situation
+        </button>
+
+        <button class="button ghost" onclick="goHome()">
+          Back to home
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/isthisallowed.js"></script>
+</body>
+</html>

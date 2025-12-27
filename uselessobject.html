@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <title>Sell a Useless Object</title>
+
+  <link rel="stylesheet" href="css/uselessobject.css">
+</head>
+
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Sell a <span>Useless Object</span></h1>
+      <p>
+        Click the button and receive a completely useless object to sell.
+      </p>
+    </header>
+
+    <section class="game">
+      <div class="object-box">
+        <p class="object-label">Your useless object is:</p>
+        <h2 id="random-object">Click the button to generate</h2>
+      </div>
+
+      <div class="buttons">
+        <button class="button primary" onclick="generateObject()">
+          Generate useless object
+        </button>
+
+        <button class="button ghost" onclick="goHome()">
+          Back to Home
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/uselessobject.js"></script>
+</body>
+</html>
